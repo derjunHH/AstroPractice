@@ -51,7 +51,7 @@ h1 {
 
 .nav-links a:hover,
 .nav-links a:focus {
-  background-color: #ff9776;
+  background-color: #efdae8;
 }
 
 @media screen and (min-width: 636px) {
@@ -67,4 +67,12 @@ h1 {
     display: inline-block;
     padding: 15px 20px;
   }
+}
+/* 小字部分的规则 */
+.note {
+	font-size: 0.75rem;
+	color: #888888;
+	display: inline-block;
+	margin-left: 8px;
+	vertical-align: middle;
 }

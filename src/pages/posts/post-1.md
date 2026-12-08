@@ -1,5 +1,5 @@
 ---
-Layout: ../layouts/post.astro
+layout: ../../layouts/post.astro
 title: '我的第一篇博客文章'
 pubDate: 2026-03-11
 description: '这是我的astro博客的第一篇文章。'
@@ -14,20 +14,23 @@ tags: ["astro","blogging","learning in public"]
 <span style="margin-right: 15px;">[关于](/about)</span>
 <span style="margin-right: 15px;">[博客](/blog)</span>
 <span style="margin-right: 15px;">[测试](/test)</span><!--使用span标签包裹利用style tag来实现右对齐像素-->
+<small class="note">--->这里是通过span标签包裹的导航栏效果</small>
 <br>
-<style>
+<!-- <style>
 .nav-link {
-	margin-right: 30px !important;
+	margin-right: 30px !important;/*!important 是写在某个声明（属性: 值）的末尾的一个标记，作用范围只有这一条声明，不涉及整条规则。*/
 	text-decoration: none !important;
 	color: #007bff !important;
 	display: inline-block !important;
 }
-</style>
+
+</style> -->
 
 <a href="/" class="nav-link">首页</a>
 <a href="/about" class="nav-link">关于</a>
 <a href="/blog" class="nav-link">博客</a>
 <a href="/test" class="nav-link">测试</a><!--通过在layout中定义类来全局生效-->
+<small class="note">--->这里是通过a标签包裹的并用class指定样式实现的导航栏</small>
 <hr><!--分界线-->
 # 我的第一篇博客文章
 
@@ -49,7 +52,7 @@ tags: ["astro","blogging","learning in public"]
 - [ ] 完成任务 3
 ## 表情符号(貌似没用 悲:(   )
 That is so funny! :joy:
-## 代码块
+## 代码块"\```js代码包裹\```"
 ```js
 console.log("Hello, world!");
 ```

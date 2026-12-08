@@ -1,0 +1,13 @@
+---
+import Layout from './Layout.astro';
+import Header from '../components/Header.astro';
+import '../styles/global.css';
+import Welcome from '../components/Welcome.astro'
+---
+<Layout>
+    <Header />
+    <article>
+        <slot />
+    </article>
+    <Welcome />
+</Layout>

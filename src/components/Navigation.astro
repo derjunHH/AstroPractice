@@ -5,6 +5,6 @@ const { path, target, title, name} = Astro.props;
 <a href="/about" target="_self" title="/about" class="nav-link">关于</a>
 <a href="/blog" target="_self" title="/blog" class="nav-link">博客</a>
 <a href="/test" target="_self" title="/test" class="nav-link">测试</a> -->
-<div id="main-menu" class="nav-links">
+<!-- <div id="main-menu" class="nav-links"> --><!--这里不能用div来标记每个链接会导致每个链接默认独占一行-->
     <a href={path} target={target} title={title} class="nav-link">{name}</a>
-</div>
+<!-- </div> -->
